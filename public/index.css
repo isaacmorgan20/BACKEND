@@ -1,0 +1,19 @@
+h1,h2 {
+    color: yellow;
+    background-color: green;
+    size: 9px;
+}
+
+p{
+    color: darkmagenta;
+    background-color: orange;
+}
+
+button{
+    background-color: blue;
+    color: white;
+    padding: 9px;
+    margin: 8px;
+    border-radius: 5px;
+    width: 8rem;
+}
